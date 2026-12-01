@@ -18,6 +18,8 @@ function notice(message,type=''){
   const status=$('#status');
   status.textContent=message;
   status.className=type;
+  const feedback=$('#save-feedback');
+  if(feedback)feedback.textContent=workspace.hidden?'':message;
 }
 function bytesToBase64(bytes){
   let binary='';
@@ -107,6 +109,8 @@ function renderEditor(){
   form.elements.byline.value=post?.byline||'Stephanie Gao';
   form.elements.excerpt.value=post?.excerpt||'';
   editor.innerHTML=post?.body||'';
+  $('#publish').textContent='Publish changes';
+  $('#save-feedback').textContent='';
   $('#editor-state').textContent=post?'Editing':'New post';
   $('#delete-post').hidden=!post;
   pendingAudio=null;removeAudio=false;$('#audio-file').value='';
@@ -190,7 +194,7 @@ function dateRank(date){
 }
 async function publish(nextPosts,message){
   if(busy)return;
-  busy=true;$('#publish').disabled=true;notice('Publishing…');
+  busy=true;$('#publish').disabled=true;$('#publish').textContent='Saving…';notice('Saving changes…');
   try{
     const source=JSON.stringify(nextPosts,null,2)+'\n';
     const result=await github(api,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,content:bytesToBase64(encoder.encode(source)),sha:fileSha,branch:'main'})});
@@ -198,8 +202,9 @@ async function publish(nextPosts,message){
     posts=nextPosts;
     dirty=false;
     renderList();renderEditor();
-    notice('Published. GitHub Pages may take a minute or two to show the change.','success');
-  }catch(error){notice(error.message,'error')}
+    $('#publish').textContent='Changes saved';
+    notice('Changes saved to GitHub. The public site may take a minute or two to update.','success');
+  }catch(error){$('#publish').textContent='Retry save';notice(error.message,'error')}
   finally{busy=false;$('#publish').disabled=false}
 }
 
@@ -231,7 +236,7 @@ $('#reset').addEventListener('click',()=>{
   localStorage.removeItem(vaultKey);token=null;unlock.hidden=true;setup.hidden=false;notice('');
 });
 $('#new-post').addEventListener('click',()=>{if(!canLeave())return;selectedId=null;renderList();renderEditor();form.elements.title.focus()});
-form.addEventListener('input',()=>{dirty=true});
+form.addEventListener('input',()=>{dirty=true;$('#publish').textContent='Publish changes';$('#save-feedback').textContent='Unsaved changes';});
 editor.addEventListener('input',()=>{dirty=true});
 $('.format-toolbar').addEventListener('mousedown',event=>{if(event.target.closest('button'))event.preventDefault()});
 $('.format-toolbar').addEventListener('click',event=>{
