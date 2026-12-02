@@ -1,6 +1,6 @@
 Stephanie Gao
 
-Canonical portfolio: https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/
+Canonical portfolio: https://stephaniesgao.github.io/
 
 About
 
@@ -61,7 +61,7 @@ An interactive particle field that runs entirely in the browser. WebGL 2 transfo
 
 WebGL 2 · Transform feedback · GPU simulation · Interaction design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/aether
+https://stephaniesgao.github.io/projects/aether
 
 Repository: https://github.com/stephaniesgao/aether
 
@@ -73,7 +73,7 @@ Provisional description: Aura Protection is a concept for making attention bound
 
 Product concept · Interaction design · Attention UX
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/aura-protection
+https://stephaniesgao.github.io/projects/aura-protection
 
 Automata Lab
 
@@ -83,7 +83,7 @@ Automata Lab is a JavaScript workbench for editing DFA, NFA, and PDA diagrams an
 
 JavaScript · DFA/NFA/PDA · Computation trees · Export
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/nfa
+https://stephaniesgao.github.io/projects/nfa
 
 Repository: https://github.com/stephaniesgao/nfa-tree-lab
 
@@ -95,7 +95,7 @@ Provisional description: Beacon was an academic tsunami preparedness project for
 
 Emergency UX · Information architecture · Offline-first design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/beacon
+https://stephaniesgao.github.io/projects/beacon
 
 BFFR
 
@@ -105,7 +105,7 @@ Provisional description: BFFR is a digital reality-check concept with a delibera
 
 Product concept · Conversational UX · Voice design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/bffr
+https://stephaniesgao.github.io/projects/bffr
 
 Buenos Aires Climate Refuges
 
@@ -115,7 +115,7 @@ Buenos Aires Climate Refuges is a bilingual React and TypeScript prototype for f
 
 React · TypeScript · Geospatial search · Bilingual UX
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/buenos-aires-refuges
+https://stephaniesgao.github.io/projects/buenos-aires-refuges
 
 Bulby
 
@@ -125,7 +125,7 @@ Bulby is an Electron desktop overlay that transcribes microphone and call audio 
 
 Electron · TypeScript · faster-whisper · Chrome extension
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/bulby
+https://stephaniesgao.github.io/projects/bulby
 
 Repository: https://github.com/stephaniesgao/local-meeting-copilot
 
@@ -137,7 +137,7 @@ Provisional description: Caughtcha is a small JavaScript experiment about notici
 
 JavaScript · Interaction design · Behavioral UX
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/caughtcha
+https://stephaniesgao.github.io/projects/caughtcha
 
 Repository: https://github.com/stephaniesgao/caughtcha
 
@@ -149,7 +149,7 @@ Provisional description: Christmas Lights is an interactive seasonal screen expe
 
 JavaScript · Motion design · Creative coding
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/christmas-lights
+https://stephaniesgao.github.io/projects/christmas-lights
 
 Cyber for Students
 
@@ -159,7 +159,7 @@ Cyber for Students taught command-line and networking fundamentals across 16 cou
 
 Linux VMs · CLI · Networking · CTF design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/cyber
+https://stephaniesgao.github.io/projects/cyber
 
 DelusionGPT
 
@@ -169,7 +169,7 @@ Provisional description: DelusionGPT is a TypeScript command-line companion for 
 
 TypeScript · Node.js · Commander · Inquirer
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/delusiongpt
+https://stephaniesgao.github.io/projects/delusiongpt
 
 Repository: https://github.com/stephaniesgao/delusiongpt
 
@@ -181,7 +181,7 @@ Category: My favourites
 
 Product mechanics · Prototyping · Brand design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/evoluer
+https://stephaniesgao.github.io/projects/evoluer
 
 Green Carbon
 
@@ -191,7 +191,7 @@ Green Carbon is a working field-mapping and farmer-logbook prototype. It uses Le
 
 Leaflet · Supabase · Geospatial data · Offline fallback
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/green-carbon
+https://stephaniesgao.github.io/projects/green-carbon
 
 Repository: https://github.com/stephaniesgao/greencarbon-extension
 
@@ -203,7 +203,7 @@ Homework Hound is a Chrome extension that sends a pixel dog across the current p
 
 JavaScript · Chrome extension · DOM interaction
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/homework-hound
+https://stephaniesgao.github.io/projects/homework-hound
 
 Repository: https://github.com/stephaniesgao/homework-dog
 
@@ -215,7 +215,7 @@ Instagram Follow Checker compares followers and following from Instagram exports
 
 Client-side ZIP parsing · JSON/HTML · Search UI
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/instagram
+https://stephaniesgao.github.io/projects/instagram
 
 Repository: https://github.com/stephaniesgao/instagram-follow-checker
 
@@ -227,7 +227,7 @@ Provisional description: Lockin Twin is a focus-companion app built with React a
 
 React · TypeScript · MediaPipe Face Mesh · Framer Motion
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/lockin-twin
+https://stephaniesgao.github.io/projects/lockin-twin
 
 Repository: https://github.com/stephaniesgao/lock-in-twin
 
@@ -239,7 +239,7 @@ Matcha turned handwritten notes into AI flashcards and practice tests for active
 
 AI study tools · Product strategy · Growth
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/matcha
+https://stephaniesgao.github.io/projects/matcha
 
 Minerva Marketplace
 
@@ -249,7 +249,7 @@ Minerva Marketplace is a peer-to-peer marketplace designed for a student communi
 
 PostgreSQL · OAuth · Scheduled email
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/marketplace
+https://stephaniesgao.github.io/projects/marketplace
 
 Mymizu
 
@@ -259,7 +259,7 @@ Mymizu is a React prototype for making water refills easier to find and repeat. 
 
 React · Google Maps · Geospatial analysis · Behavioral design
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/mymizu
+https://stephaniesgao.github.io/projects/mymizu
 
 Repository: https://github.com/stephaniesgao/mymizu-extension
 
@@ -271,7 +271,7 @@ Preclass is a Manifest V3 Chrome and Edge extension for Minerva Forum. It collec
 
 JavaScript · Manifest V3 · DOM extraction · Browser automation
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/preclass
+https://stephaniesgao.github.io/projects/preclass
 
 Repository: https://github.com/stephaniesgao/preclass
 
@@ -283,7 +283,7 @@ Provisional description: seen. is a TypeScript and Next.js experiment built arou
 
 Next.js · TypeScript · React · OpenRouter
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/seen
+https://stephaniesgao.github.io/projects/seen
 
 Repository: https://github.com/stephaniesgao/seen.
 
@@ -295,7 +295,7 @@ Setlist is a weekly gym dashboard that stores workout entries in the browser. It
 
 Browser storage · Photo attachments · Duration calculation · CSV export
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/setlist
+https://stephaniesgao.github.io/projects/setlist
 
 Repository: https://github.com/stephaniesgao/setlist-gym-log
 
@@ -307,7 +307,7 @@ Provisional description: Speakeasy Terminal is a concept for a hidden space navi
 
 Command UX · Interaction design · Information architecture
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/speakeasy-terminal
+https://stephaniesgao.github.io/projects/speakeasy-terminal
 
 Vectorizer
 
@@ -317,7 +317,7 @@ Vectorizer converts images and video frames into 50 × 50 grayscale matrices for
 
 Python · Flask · Image processing · Linear algebra
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/vectorizer
+https://stephaniesgao.github.io/projects/vectorizer
 
 Repository: https://github.com/stephaniesgao/vectorizer
 
@@ -329,7 +329,7 @@ Yuki Issei combined a musician’s web presence, visual identity, and short-form
 
 Web development · Video editing · Creative production
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#projects/yuki-issei
+https://stephaniesgao.github.io/projects/yuki-issei
 
 Places
 
@@ -437,7 +437,7 @@ References
 [2] Microsoft Research (2026). Hybrid Computer Use.
 [3] Reuters (2026). AI Agent Firm Instinct Raises $1 Billion in Latest Funding Round.
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#blog/instinct-and-the-internet-we-built-for-ourselves
+https://stephaniesgao.github.io/blog/instinct-and-the-internet-we-built-for-ourselves
 
 Writing: Was Lady Gaga's Meat Dress a Warning About AI?
 
@@ -523,7 +523,7 @@ References
 [2] Bainbridge, L. (1983). Ironies of Automation. Automatica, 19(6), 775–779.
 [3] Sele, D., & Chugunova, M. (2024). Putting a Human in the Loop: Increasing Uptake, but Decreasing Accuracy of Automated Decision-Making. PLOS ONE, 19(2), e0298037.
 
-https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/#blog/was-lady-gagas-meat-dress-a-warning-about-ai
+https://stephaniesgao.github.io/blog/was-lady-gagas-meat-dress-a-warning-about-ai
 
 
 Links
@@ -532,4 +532,4 @@ Email: mailto:stephaniesgao@gmail.com
 LinkedIn: https://www.linkedin.com/in/stephaniesgao
 GitHub: https://github.com/stephaniesgao
 Instagram: https://www.instagram.com/stephanie_tyc/
-Résumé: https://stephanie-gao-fieldnotes.stephyg.chatgpt.site/Stephanie-Gao-Resume.pdf
+Résumé: https://stephaniesgao.github.io/Stephanie-Gao-Resume.pdf

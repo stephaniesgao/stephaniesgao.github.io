@@ -196,6 +196,11 @@ async function publish(nextPosts,message){
   if(busy)return;
   busy=true;$('#publish').disabled=true;$('#publish').textContent='Saving…';notice('Saving changes…');
   try{
+    const added=nextPosts.filter(post=>!posts.some(saved=>saved.id===post.id));
+    if(added.length){
+      const shell=await github(`${repoApi}/contents/index.html?ref=main`);
+      await commitFiles(added.map(post=>({path:`blog/${post.id}/index.html`,mode:'100644',type:'blob',sha:shell.sha})), 'Create clean URLs for new blog posts');
+    }
     const source=JSON.stringify(nextPosts,null,2)+'\n';
     const result=await github(api,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,content:bytesToBase64(encoder.encode(source)),sha:fileSha,branch:'main'})});
     fileSha=result.content.sha;

@@ -31,14 +31,14 @@ page = f'''<!doctype html>
 <style>html,body{{height:auto;overflow:auto}}.site{{display:block;height:auto;max-width:750px;margin:52px auto 70px;padding:0 25px}}main{{overflow:visible;height:auto;max-height:none;padding:0}}nav{{position:static}}audio{{width:100%}}</style>
 </head><body><div class="site">
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main navigation"><a href="/#home">home</a><a href="/#projects">projects</a><a href="/#experiences">experiences</a><a href="/#blog" aria-current="page">blog</a></nav>
+<nav aria-label="Main navigation"><a href="/">home</a><a href="/projects/">projects</a><a href="/experiences/">experiences</a><a href="/blog/" aria-current="page">blog</a></nav>
 <main id="main" tabindex="-1"><article class="blog-article">
-<p class="back"><a href="/#blog">← Writing</a></p>
+<p class="back"><a href="/blog/">← Writing</a></p>
 <header class="blog-header"><h1>{title}</h1><p class="blog-deck">{description}</p>
 <div class="blog-audio"><p>Listen to the essay</p><audio controls preload="none" src="/{e(post['audio'])}" aria-label="Listen to the essay"></audio></div>
 <p class="blog-byline">{e(post['byline'])} · {e(post['date'])}</p></header>
 <details class="blog-contents"><summary>Contents</summary><ol>{contents}</ol></details>
-<div class="blog-body">{post['body']}</div><p class="blog-end"><a href="/#blog">← Back to writing</a></p>
+<div class="blog-body">{post['body']}</div><p class="blog-end"><a href="/blog/">← Back to writing</a></p>
 </article></main></div></body></html>
 '''
 target = root / 'blog' / slug / 'index.html'
